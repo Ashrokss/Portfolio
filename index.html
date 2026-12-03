@@ -806,6 +806,33 @@
           <ul class="project-list">
 
             <li class="project-item active" data-filter-item data-category="genai">
+              <a href="./assets/videos/lyric-story.mp4" data-video-open>
+
+                <figure class="project-img">
+                  <div class="image-loader-overlay">
+                    <div class="loadingspinner">
+                      <div id="square1"></div>
+                      <div id="square2"></div>
+                      <div id="square3"></div>
+                      <div id="square4"></div>
+                      <div id="square5"></div>
+                    </div>
+                  </div>
+                  <div class="project-item-icon-box">
+                    <ion-icon name="play-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-genai-video.webp" alt="Lyric Story video still" loading="lazy"
+                    onload="this.parentElement.classList.add('loaded')">
+                </figure>
+
+                <h3 class="project-title">Lyric Story</h3>
+
+                <p class="project-category">GenAI</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="genai">
               <a href="https://github.com/Ashrokss/AI-Agents" target="_blank" rel="noopener noreferrer">
 
                 <figure class="project-img">
@@ -1350,6 +1377,13 @@
           </ul>
 
         </section>
+
+        <dialog class="gallery-lightbox video-lightbox" data-video-dialog aria-label="Lyric Story video">
+          <button class="gallery-lightbox-close" data-video-close aria-label="Close">&times;</button>
+          <video src="./assets/videos/lyric-story.mp4" poster="./assets/images/project-genai-video.webp"
+            controls playsinline preload="none"></video>
+          <p>Directed and generated end-to-end with Claude Code: scenes, motion, and render pipeline.</p>
+        </dialog>
 
       </article>
 

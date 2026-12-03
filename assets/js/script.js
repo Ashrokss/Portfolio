@@ -818,3 +818,24 @@ askForm.addEventListener("submit", async function (e) {
     else if (!raf) draw();
   }).observe(wrap);
 })();
+
+
+
+// project video lightbox (native <dialog>; the card's href is the no-JS fallback)
+(() => {
+  const dialog = document.querySelector('[data-video-dialog]');
+  if (!dialog) return;
+  const video = dialog.querySelector('video');
+
+  document.querySelectorAll('[data-video-open]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      dialog.showModal();
+      video.play().catch(() => {}); // autoplay with sound may be blocked; controls remain
+    });
+  });
+
+  dialog.querySelector('[data-video-close]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => { video.pause(); video.currentTime = 0; });
+})();

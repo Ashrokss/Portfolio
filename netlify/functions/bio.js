@@ -58,6 +58,9 @@ the exact URL given — e.g. [AI Agents](https://github.com/Ashrokss/AI-Agents)
 project that has none listed (the two Google Doc write-ups below).
 
 GenAI / AI Agents:
+- Lyric Story — a 10-second vertical lyric video Ashish directed and generated
+  end-to-end with Claude Code (HTML/CSS scenes rendered frame-by-frame with
+  Puppeteer, encoded with ffmpeg). Watch it on the Projects tab of this site.
 - [AI Agents](https://github.com/Ashrokss/AI-Agents) — collection of real-world
   agentic application demos.
 - [Google Calendar Assistant](https://github.com/Ashrokss/Google-Calendar-Assistant)
