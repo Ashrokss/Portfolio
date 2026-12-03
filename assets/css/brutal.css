@@ -1360,6 +1360,18 @@
   cursor: pointer;
 }
 
+[data-brutal] .video-lightbox,
+[data-brutal] .video-lightbox .gallery-lightbox-close {
+  border-radius: 0;
+  color: var(--brutal-ink);
+}
+
+[data-brutal] .video-lightbox video {
+  height: min(70vh, 1280px);
+  border-radius: 0;
+  border: 2px solid var(--brutal-ink);
+}
+
 @media (max-width: 580px) {
   [data-brutal] .gallery-grid {
     columns: 1;

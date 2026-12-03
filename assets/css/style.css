@@ -1709,6 +1709,49 @@ main {
   margin-left: 10px;
 }
 
+.video-lightbox {
+  margin: auto;
+  padding: 16px;
+  max-width: 92vw;
+  border: 1px solid var(--jet);
+  border-radius: 16px;
+  background: var(--eerie-black-2);
+  color: var(--white-2);
+  box-shadow: var(--shadow-2);
+}
+
+.video-lightbox::backdrop { background: hsla(0, 0%, 0%, 0.75); }
+
+.video-lightbox video {
+  display: block;
+  height: min(75vh, 1280px);
+  max-width: 100%;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+  border-radius: 10px;
+  background: #000;
+}
+
+.video-lightbox p {
+  max-width: 42ch;
+  margin: 12px auto 0;
+  font-size: var(--fs-6);
+  text-align: center;
+}
+
+.video-lightbox .gallery-lightbox-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--onyx);
+  color: var(--orange-yellow-crayola);
+  font-size: 20px;
+}
+
 .project-title {
   color: var(--white-2);
   font-size: var(--fs-5);

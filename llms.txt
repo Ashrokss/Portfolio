@@ -89,6 +89,10 @@ Interests: Cloud Architecture, Infrastructure as Code, CI/CD Automation, Generat
 - **Details**: AI assistant allowing users to schedule, update, and manage Google Calendar events using natural conversational commands.
 - **Link**: https://github.com/Ashrokss/Google-Calendar-Assistant
 
+### Lyric Story video (GenAI, creative)
+- **Tech**: Claude Code, HTML/CSS motion scenes, Puppeteer frame rendering, ffmpeg
+- **Details**: 10-second vertical lyric video directed and generated end-to-end with Claude Code, built from Ashish's own photos. Playable on the Projects tab of the portfolio.
+
 ### 4. Vision Voice Agent (GenAI)
 - **Tech**: Python, Multimodal Vision LLMs, Voice Recognition / TTS
 - **Details**: Real-time multimodal AI assistant capable of processing video/image input and interacting via natural voice responses.
